@@ -1,0 +1,149 @@
+# Central configuration for the Addis Ababa road-crash severity project.
+# Every stage reads its settings from here, so the stages agree with each other.
+# All paths are relative to the repository root.
+
+project:
+  name: addis-road-crash-severity
+  random_seed: 42
+
+dataset:
+  title: "Road Traffic Accident Dataset of Addis Ababa City"
+  author: "Tarikwa Tesfa Bedane"
+  publisher: "Mendeley Data (version 2, published 2024-03-12)"
+  doi: "10.17632/xytv86278f.2"
+  landing_page: "https://data.mendeley.com/datasets/xytv86278f/2"
+  license: "CC BY 4.0"
+  source_description: "Police records from Addis Ababa sub-cities, 2017-2020, with sensitive information removed."
+  # Official raw file "RTA Dataset.csv". Scripted requests may be blocked by Cloudflare.
+  official_url: "https://data.mendeley.com/public-files/datasets/xytv86278f/files/059292dd-1d37-4b87-9c3e-1e0c5ab7a388/file_downloaded"
+  # Public GitHub mirror, verified byte-for-byte identical to the official file (same SHA-256).
+  mirror_url: "https://raw.githubusercontent.com/avikumart/Road-Traffic-Severity-Classification-Project/main/RTA%20Dataset.csv"
+  expected_sha256: "975716a9e7014e5f49eaca3cf7ba282f3fa7a36db3a30fca79d7cb42e06df053"
+  expected_size_bytes: 4302433
+  expected_rows: 12316
+  expected_columns: 32
+
+paths:
+  raw_csv: data/raw/RTA_Dataset.csv
+  source_metadata: data/raw/source_metadata.json
+  clean_csv: data/interim/rta_clean.csv
+  train_csv: data/processed/train.csv
+  val_csv: data/processed/val.csv
+  test_csv: data/processed/test.csv
+  figures_dir: reports/figures
+  tables_dir: reports/tables
+  reports_dir: reports
+  models_dir: models
+
+schema:
+  target: Accident_severity
+  # Raw spelling of the target labels, as found in the source file.
+  target_raw_labels: ["Slight Injury", "Serious Injury", "Fatal injury"]
+  # Cleaned spelling, ordered from least to most severe.
+  target_order: ["Slight Injury", "Serious Injury", "Fatal Injury"]
+  time_column: Time
+  numeric_columns: [Number_of_vehicles_involved, Number_of_casualties]
+  # Plausible bounds used only for validation (not facts about the data).
+  numeric_ranges:
+    Number_of_vehicles_involved: [1, 20]
+    Number_of_casualties: [1, 30]
+  # Fields that describe the injured people. They are only known after a crash has happened.
+  # Whether they may be used as predictors is a decision for the feature stage (leakage review).
+  casualty_columns:
+    - Number_of_casualties
+    - Casualty_class
+    - Sex_of_casualty
+    - Age_band_of_casualty
+    - Casualty_severity
+    - Work_of_casuality
+    - Fitness_of_casuality
+  # Original column names are kept exactly as in the source (including its spelling mistakes)
+  # so that every column can be traced back to the Mendeley file.
+  columns:
+    - Time
+    - Day_of_week
+    - Age_band_of_driver
+    - Sex_of_driver
+    - Educational_level
+    - Vehicle_driver_relation
+    - Driving_experience
+    - Type_of_vehicle
+    - Owner_of_vehicle
+    - Service_year_of_vehicle
+    - Defect_of_vehicle
+    - Area_accident_occured
+    - Lanes_or_Medians
+    - Road_allignment
+    - Types_of_Junction
+    - Road_surface_type
+    - Road_surface_conditions
+    - Light_conditions
+    - Weather_conditions
+    - Type_of_collision
+    - Number_of_vehicles_involved
+    - Number_of_casualties
+    - Vehicle_movement
+    - Casualty_class
+    - Sex_of_casualty
+    - Age_band_of_casualty
+    - Casualty_severity
+    - Work_of_casuality
+    - Fitness_of_casuality
+    - Pedestrian_movement
+    - Cause_of_accident
+    - Accident_severity
+  # Columns whose value set is fixed and known in advance (used to flag unexpected values).
+  expected_values:
+    Day_of_week: [Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday]
+    Sex_of_driver: [Male, Female]
+    Light_conditions: ["Daylight", "Darkness - lights lit", "Darkness - no lighting", "Darkness - lights unlit"]
+    Road_surface_conditions: ["Dry", "Wet or damp", "Snow", "Flood over 3cm. deep"]
+
+cleaning:
+  # Values (compared after trimming, ignoring case) that mean "no information".
+  placeholder_tokens: ["", "na", "n/a", "nan", "null", "unknown"]
+  # Text columns that contain stray numeric codes with no documented meaning.
+  # A bare code such as 5 becomes "Code 5" so it can never be mistaken for a number.
+  numeric_code_columns: [Defect_of_vehicle, Age_band_of_casualty]
+  # Columns whose values are all numeric codes by design; they stay as text categories.
+  coded_categorical_columns: [Casualty_severity]
+  target_label_map:
+    "Fatal injury": "Fatal Injury"
+  drop_exact_duplicates: true
+  # Explicit, documented repairs of corrupted text. match: exact | substring | regex.
+  # replace: null means "set to missing" (used when the original value cannot be recovered).
+  value_repairs:
+    - columns: [Pedestrian_movement]
+      match: substring
+      find: "statioNot a Pedestrianry"
+      replace: "stationary"
+      reason: "A global find-and-replace of 'na' with 'Not a Pedestrian' damaged the word 'stationary'."
+    - columns: [Fitness_of_casuality]
+      match: exact
+      find: "NormalNormal"
+      replace: "Normal"
+      reason: "The same label was written twice with no separator; the intended value is 'Normal'."
+    - columns: [Lanes_or_Medians]
+      match: exact
+      find: "other"
+      replace: "Other"
+      reason: "Every other column spells this category 'Other'; only the capitalisation differs, so it is standardised."
+    - columns: [Area_accident_occured]
+      match: exact
+      find: "Rural village areasOffice areas"
+      replace: null
+      reason: "Two different categories were glued together; the intended one cannot be recovered, so it is set to missing."
+    - columns: all_categorical
+      match: regex
+      find: '(?<=\d)\?(?=\d)'
+      replace: "-"
+      reason: "A '?' between two digits is a lost range dash (for example 'Lorry (41?100Q)'). The file is pure ASCII, so the dash was lost before publication."
+
+split:
+  # Proposal for the feature stage (Amanuel may change it and must justify the change).
+  val_size: 0.15
+  test_size: 0.15
+  stratify_on: Accident_severity
+
+evaluation:
+  primary_metric: macro_f1
