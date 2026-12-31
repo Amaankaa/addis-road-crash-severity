@@ -1,0 +1,246 @@
+feature,category,n,n_slight,n_serious,n_fatal,pct_serious_or_fatal,pct_fatal,n_at_least_min
+Day_of_week,Friday,2041,1712,313,16,16.12,0.78,True
+Day_of_week,Monday,1681,1465,204,12,12.85,0.71,True
+Day_of_week,Saturday,1666,1384,245,37,16.93,2.22,True
+Day_of_week,Sunday,1467,1242,190,35,15.34,2.39,True
+Day_of_week,Thursday,1851,1557,272,22,15.88,1.19,True
+Day_of_week,Tuesday,1770,1496,257,17,15.48,0.96,True
+Day_of_week,Wednesday,1840,1559,262,19,15.27,1.03,True
+Age_band_of_driver,18-30,4271,3605,604,62,15.59,1.45,True
+Age_band_of_driver,31-50,4087,3492,541,54,14.56,1.32,True
+Age_band_of_driver,Missing,1548,1370,172,6,11.5,0.39,True
+Age_band_of_driver,Over 51,1585,1304,257,24,17.73,1.51,True
+Age_band_of_driver,Under 18,825,644,169,12,21.94,1.45,True
+Sex_of_driver,Female,701,592,104,5,15.55,0.71,True
+Sex_of_driver,Male,11437,9664,1621,152,15.5,1.33,True
+Sex_of_driver,Missing,178,159,18,1,10.67,0.56,True
+Educational_level,Above high school,362,304,53,5,16.02,1.38,True
+Educational_level,Elementary school,2163,1825,314,24,15.63,1.11,True
+Educational_level,High school,1110,949,146,15,14.5,1.35,True
+Educational_level,Illiterate,45,39,6,0,13.33,0.0,True
+Educational_level,Junior high school,7619,6439,1083,97,15.49,1.27,True
+Educational_level,Missing,841,708,119,14,15.81,1.66,True
+Educational_level,Writing & reading,176,151,22,3,14.2,1.7,True
+Vehicle_driver_relation,Employee,9627,8156,1357,114,15.28,1.18,True
+Vehicle_driver_relation,Missing,593,499,85,9,15.85,1.52,True
+Vehicle_driver_relation,Other,123,108,14,1,12.2,0.81,True
+Vehicle_driver_relation,Owner,1973,1652,287,34,16.27,1.72,True
+Driving_experience,1-2yr,1756,1507,228,21,14.18,1.2,True
+Driving_experience,2-5yr,2613,2186,381,46,16.34,1.76,True
+Driving_experience,5-10yr,3363,2860,462,41,14.96,1.22,True
+Driving_experience,Above 10yr,2262,1910,323,29,15.56,1.28,True
+Driving_experience,Below 1yr,1342,1128,207,7,15.95,0.52,True
+Driving_experience,Missing,862,719,129,14,16.59,1.62,True
+Driving_experience,No Licence,118,105,13,0,11.02,0.0,True
+Type_of_vehicle,Automobile,3205,2693,472,40,15.98,1.25,True
+Type_of_vehicle,Bajaj,29,26,3,0,10.34,0.0,False
+Type_of_vehicle,Bicycle,21,20,1,0,4.76,0.0,False
+Type_of_vehicle,Long lorry,383,312,67,4,18.54,1.04,True
+Type_of_vehicle,Lorry (11-40Q),541,435,99,7,19.59,1.29,True
+Type_of_vehicle,Lorry (41-100Q),2186,1880,280,26,14.0,1.19,True
+Type_of_vehicle,Missing,950,823,116,11,13.37,1.16,True
+Type_of_vehicle,Motorcycle,177,145,29,3,18.08,1.69,True
+Type_of_vehicle,Other,1208,1054,138,16,12.75,1.32,True
+Type_of_vehicle,Pick up upto 10Q,811,664,132,15,18.13,1.85,True
+Type_of_vehicle,Public (12 seats),711,607,95,9,14.63,1.27,True
+Type_of_vehicle,Public (13-45 seats),532,437,84,11,17.86,2.07,True
+Type_of_vehicle,Public (> 45 seats),404,347,55,2,14.11,0.5,True
+Type_of_vehicle,Ridden horse,76,65,11,0,14.47,0.0,True
+Type_of_vehicle,Special vehicle,84,66,17,1,21.43,1.19,True
+Type_of_vehicle,Stationwagen,687,580,99,8,15.57,1.16,True
+Type_of_vehicle,Taxi,265,223,37,5,15.85,1.89,True
+Type_of_vehicle,Turbo,46,38,8,0,17.39,0.0,True
+Owner_of_vehicle,Governmental,1041,894,131,16,14.12,1.54,True
+Owner_of_vehicle,Missing,482,406,71,5,15.77,1.04,True
+Owner_of_vehicle,Organization,312,270,38,4,13.46,1.28,True
+Owner_of_vehicle,Other,22,21,1,0,4.55,0.0,False
+Owner_of_vehicle,Owner,10459,8824,1502,133,15.63,1.27,True
+Service_year_of_vehicle,1-2yr,827,707,111,9,14.51,1.09,True
+Service_year_of_vehicle,2-5yrs,1792,1511,253,28,15.68,1.56,True
+Service_year_of_vehicle,5-10yrs,1280,1073,191,16,16.17,1.25,True
+Service_year_of_vehicle,Above 10yr,1324,1126,186,12,14.95,0.91,True
+Service_year_of_vehicle,Below 1yr,282,233,43,6,17.38,2.13,True
+Service_year_of_vehicle,Missing,6811,5765,959,87,15.36,1.28,True
+Defect_of_vehicle,Code 5,36,30,6,0,16.67,0.0,True
+Defect_of_vehicle,Code 7,76,62,14,0,18.42,0.0,True
+Defect_of_vehicle,Missing,4427,3776,598,53,14.71,1.2,True
+Defect_of_vehicle,No defect,7777,6547,1125,105,15.82,1.35,True
+Area_accident_occured,Church areas,1060,909,141,10,14.25,0.94,True
+Area_accident_occured,Hospital areas,121,109,12,0,9.92,0.0,True
+Area_accident_occured,Industrial areas,456,390,60,6,14.47,1.32,True
+Area_accident_occured,Market areas,63,53,7,3,15.87,4.76,True
+Area_accident_occured,Missing,281,234,42,5,16.73,1.78,True
+Area_accident_occured,Office areas,3451,2937,475,39,14.89,1.13,True
+Area_accident_occured,Other,3819,3230,546,43,15.42,1.13,True
+Area_accident_occured,Outside rural areas,218,177,40,1,18.81,0.46,True
+Area_accident_occured,Recreational areas,328,280,40,8,14.63,2.44,True
+Area_accident_occured,Residential areas,2060,1699,324,37,17.52,1.8,True
+Area_accident_occured,Rural village areas,44,41,2,1,6.82,2.27,True
+Area_accident_occured,School areas,415,356,54,5,14.22,1.2,True
+Lanes_or_Medians,Double carriageway (median),1020,881,132,7,13.63,0.69,True
+Lanes_or_Medians,Missing,442,383,54,5,13.35,1.13,True
+Lanes_or_Medians,One way,845,719,114,12,14.91,1.42,True
+Lanes_or_Medians,Other,1660,1396,242,22,15.9,1.33,True
+Lanes_or_Medians,Two-way (divided with broken lines road marking),4411,3706,656,49,15.98,1.11,True
+Lanes_or_Medians,Two-way (divided with solid lines road marking),142,120,21,1,15.49,0.7,True
+Lanes_or_Medians,Undivided Two way,3796,3210,524,62,15.44,1.63,True
+Road_allignment,Escarpments,113,98,14,1,13.27,0.88,True
+Road_allignment,Gentle horizontal curve,163,140,20,3,14.11,1.84,True
+Road_allignment,Missing,142,118,22,2,16.9,1.41,True
+Road_allignment,Sharp reverse curve,57,48,9,0,15.79,0.0,True
+Road_allignment,Steep grade downward with mountainous terrain,429,362,63,4,15.62,0.93,True
+Road_allignment,Steep grade upward with mountainous terrain,19,13,5,1,31.58,5.26,False
+Road_allignment,Tangent road with flat terrain,10459,8853,1466,140,15.36,1.34,True
+Road_allignment,Tangent road with mild grade and flat terrain,501,422,77,2,15.77,0.4,True
+Road_allignment,Tangent road with mountainous terrain and,396,331,61,4,16.41,1.01,True
+Road_allignment,Tangent road with rolling terrain,37,30,6,1,18.92,2.7,True
+Types_of_Junction,Crossing,2177,1920,245,12,11.81,0.55,True
+Types_of_Junction,Missing,1078,891,168,19,17.35,1.76,True
+Types_of_Junction,No junction,3837,3185,581,71,16.99,1.85,True
+Types_of_Junction,O Shape,164,137,26,1,16.46,0.61,True
+Types_of_Junction,Other,445,360,83,2,19.1,0.45,True
+Types_of_Junction,T Shape,60,53,7,0,11.67,0.0,True
+Types_of_Junction,X Shape,12,12,0,0,0.0,0.0,False
+Types_of_Junction,Y Shape,4543,3857,633,53,15.1,1.17,True
+Road_surface_type,Asphalt roads,11296,9555,1593,148,15.41,1.31,True
+Road_surface_type,Asphalt roads with some distress,81,73,7,1,9.88,1.23,True
+Road_surface_type,Earth roads,358,302,49,7,15.64,1.96,True
+Road_surface_type,Gravel roads,242,197,45,0,18.6,0.0,True
+Road_surface_type,Missing,172,148,23,1,13.95,0.58,True
+Road_surface_type,Other,167,140,26,1,16.17,0.6,True
+Road_surface_conditions,Dry,9340,7887,1332,121,15.56,1.3,True
+Road_surface_conditions,Flood over 3cm. deep,2,2,0,0,0.0,0.0,False
+Road_surface_conditions,Snow,70,66,4,0,5.71,0.0,True
+Road_surface_conditions,Wet or damp,2904,2460,407,37,15.29,1.27,True
+Light_conditions,Darkness - lights lit,3286,2755,465,66,16.16,2.01,True
+Light_conditions,Darkness - lights unlit,40,33,7,0,17.5,0.0,True
+Light_conditions,Darkness - no lighting,192,138,49,5,28.12,2.6,True
+Light_conditions,Daylight,8798,7489,1222,87,14.88,0.99,True
+Weather_conditions,Cloudy,125,117,8,0,6.4,0.0,True
+Weather_conditions,Fog or mist,10,9,1,0,10.0,0.0,False
+Weather_conditions,Missing,292,241,51,0,17.47,0.0,True
+Weather_conditions,Normal,10063,8454,1474,135,15.99,1.34,True
+Weather_conditions,Other,296,268,28,0,9.46,0.0,True
+Weather_conditions,Raining,1331,1150,158,23,13.6,1.73,True
+Weather_conditions,Raining and Windy,40,38,2,0,5.0,0.0,True
+Weather_conditions,Snow,61,56,5,0,8.2,0.0,True
+Weather_conditions,Windy,98,82,16,0,16.33,0.0,True
+Type_of_collision,Collision with animals,171,142,27,2,16.96,1.17,True
+Type_of_collision,Collision with pedestrians,896,733,141,22,18.19,2.46,True
+Type_of_collision,Collision with roadside objects,1786,1490,272,24,16.57,1.34,True
+Type_of_collision,Collision with roadside-parked vehicles,54,49,5,0,9.26,0.0,True
+Type_of_collision,Fall from vehicles,34,30,4,0,11.76,0.0,True
+Type_of_collision,Missing,169,135,32,2,20.12,1.18,True
+Type_of_collision,Other,26,23,3,0,11.54,0.0,False
+Type_of_collision,Rollover,397,339,54,4,14.61,1.01,True
+Type_of_collision,Vehicle with vehicle collision,8774,7467,1203,104,14.9,1.19,True
+Type_of_collision,With Train,9,7,2,0,22.22,0.0,False
+Number_of_vehicles_involved,1,1996,1434,519,43,28.16,2.15,True
+Number_of_vehicles_involved,2,8340,7273,963,104,12.79,1.25,True
+Number_of_vehicles_involved,3,1568,1347,210,11,14.09,0.7,True
+Number_of_vehicles_involved,4,363,324,39,0,10.74,0.0,True
+Number_of_vehicles_involved,6,42,30,12,0,28.57,0.0,True
+Number_of_vehicles_involved,7,7,7,0,0,0.0,0.0,False
+Number_of_casualties,1,8397,7107,1222,68,15.36,0.81,True
+Number_of_casualties,2,2290,1966,300,24,14.15,1.05,True
+Number_of_casualties,3,909,777,116,16,14.52,1.76,True
+Number_of_casualties,4,394,304,46,44,22.84,11.17,True
+Number_of_casualties,5,207,169,32,6,18.36,2.9,True
+Number_of_casualties,6,89,62,27,0,30.34,0.0,True
+Number_of_casualties,7,22,22,0,0,0.0,0.0,False
+Number_of_casualties,8,8,8,0,0,0.0,0.0,False
+Vehicle_movement,Entering a junction,193,163,26,4,15.54,2.07,True
+Vehicle_movement,Getting off,339,290,44,5,14.45,1.47,True
+Vehicle_movement,Going straight,8158,6922,1137,99,15.15,1.21,True
+Vehicle_movement,Missing,396,322,67,7,18.69,1.77,True
+Vehicle_movement,Moving Backward,985,831,142,12,15.63,1.22,True
+Vehicle_movement,Other,937,797,130,10,14.94,1.07,True
+Vehicle_movement,Overtaking,96,83,8,5,13.54,5.21,True
+Vehicle_movement,Parked,10,8,2,0,20.0,0.0,False
+Vehicle_movement,Reversing,563,469,87,7,16.7,1.24,True
+Vehicle_movement,Stopping,61,50,10,1,18.03,1.64,True
+Vehicle_movement,Turnover,489,405,77,7,17.18,1.43,True
+Vehicle_movement,U-Turn,50,41,9,0,18.0,0.0,True
+Vehicle_movement,Waiting to go,39,34,4,1,12.82,2.56,True
+Casualty_class,Driver or rider,4944,4154,719,71,15.98,1.44,True
+Casualty_class,Missing,4443,3781,614,48,14.9,1.08,True
+Casualty_class,Passenger,1280,1086,182,12,15.16,0.94,True
+Casualty_class,Pedestrian,1649,1394,228,27,15.46,1.64,True
+Sex_of_casualty,Female,2620,2230,361,29,14.89,1.11,True
+Sex_of_casualty,Male,5253,4404,768,81,16.16,1.54,True
+Sex_of_casualty,Missing,4443,3781,614,48,14.9,1.08,True
+Age_band_of_casualty,18-30,3145,2607,487,51,17.11,1.62,True
+Age_band_of_casualty,31-50,2455,2079,349,27,15.32,1.1,True
+Age_band_of_casualty,Code 5,244,197,44,3,19.26,1.23,True
+Age_band_of_casualty,Missing,4443,3781,614,48,14.9,1.08,True
+Age_band_of_casualty,Over 51,994,855,123,16,13.98,1.61,True
+Age_band_of_casualty,Under 18,1035,896,126,13,13.43,1.26,True
+Casualty_severity,1,26,23,3,0,11.54,0.0,False
+Casualty_severity,2,771,663,98,10,14.01,1.3,True
+Casualty_severity,3,7076,5948,1028,100,15.94,1.41,True
+Casualty_severity,Missing,4443,3781,614,48,14.9,1.08,True
+Work_of_casuality,Driver,5903,4999,824,80,15.31,1.36,True
+Work_of_casuality,Employee,553,459,90,4,17.0,0.72,True
+Work_of_casuality,Missing,3217,2717,458,42,15.54,1.31,True
+Work_of_casuality,Other,463,387,71,5,16.41,1.08,True
+Work_of_casuality,Self-employed,2044,1743,274,27,14.73,1.32,True
+Work_of_casuality,Student,103,84,19,0,18.45,0.0,True
+Work_of_casuality,Unemployed,33,26,7,0,21.21,0.0,True
+Fitness_of_casuality,Blind,18,17,1,0,5.56,0.0,False
+Fitness_of_casuality,Deaf,18,14,4,0,22.22,0.0,False
+Fitness_of_casuality,Missing,2635,2235,369,31,15.18,1.18,True
+Fitness_of_casuality,Normal,9627,8136,1365,126,15.49,1.31,True
+Fitness_of_casuality,Other,18,13,4,1,27.78,5.56,False
+Pedestrian_movement,Crossing from driver's nearside,140,111,28,1,20.71,0.71,True
+Pedestrian_movement,Crossing from nearside - masked by parked or stationary vehicle,337,279,51,7,17.21,2.08,True
+Pedestrian_movement,Crossing from offside - masked by parked or stationary vehicle,72,61,10,1,15.28,1.39,True
+Pedestrian_movement,"In carriageway, stationary - not crossing (standing or playing)",46,41,5,0,10.87,0.0,True
+Pedestrian_movement,"In carriageway, stationary - not crossing (standing or playing) - masked by parked or stationary vehicle",13,13,0,0,0.0,0.0,False
+Pedestrian_movement,Not a Pedestrian,11390,9642,1606,142,15.35,1.25,True
+Pedestrian_movement,Unknown or other,293,246,40,7,16.04,2.39,True
+Pedestrian_movement,"Walking along in carriageway, back to traffic",18,15,3,0,16.67,0.0,False
+Pedestrian_movement,"Walking along in carriageway, facing traffic",7,7,0,0,0.0,0.0,False
+Cause_of_accident,Changing lane to the left,1473,1251,206,16,15.07,1.09,True
+Cause_of_accident,Changing lane to the right,1808,1525,260,23,15.65,1.27,True
+Cause_of_accident,Driving at high speed,174,141,31,2,18.97,1.15,True
+Cause_of_accident,Driving carelessly,1402,1171,209,22,16.48,1.57,True
+Cause_of_accident,Driving to the left,284,227,53,4,20.07,1.41,True
+Cause_of_accident,Driving under the influence of drugs,340,289,46,5,15.0,1.47,True
+Cause_of_accident,Drunk driving,27,24,3,0,11.11,0.0,False
+Cause_of_accident,Getting off the vehicle improperly,197,165,29,3,16.24,1.52,True
+Cause_of_accident,Improper parking,25,22,2,1,12.0,4.0,False
+Cause_of_accident,Missing,25,23,2,0,8.0,0.0,False
+Cause_of_accident,Moving Backward,1137,949,162,26,16.53,2.29,True
+Cause_of_accident,No distancing,2263,1940,303,20,14.27,0.88,True
+Cause_of_accident,No priority to pedestrian,721,621,95,5,13.87,0.69,True
+Cause_of_accident,No priority to vehicle,1207,1045,149,13,13.42,1.08,True
+Cause_of_accident,Other,456,385,64,7,15.57,1.54,True
+Cause_of_accident,Overloading,59,47,10,2,20.34,3.39,True
+Cause_of_accident,Overspeed,61,45,15,1,26.23,1.64,True
+Cause_of_accident,Overtaking,430,351,75,4,18.37,0.93,True
+Cause_of_accident,Overturning,149,124,23,2,16.78,1.34,True
+Cause_of_accident,Turnover,78,70,6,2,10.26,2.56,True
+Hour_of_day,0,206,163,38,5,20.87,2.43,True
+Hour_of_day,1,134,113,17,4,15.67,2.99,True
+Hour_of_day,10,500,448,52,0,10.4,0.0,True
+Hour_of_day,11,603,511,80,12,15.26,1.99,True
+Hour_of_day,12,691,598,88,5,13.46,0.72,True
+Hour_of_day,13,772,657,108,7,14.9,0.91,True
+Hour_of_day,14,639,550,86,3,13.93,0.47,True
+Hour_of_day,15,874,724,142,8,17.16,0.92,True
+Hour_of_day,16,921,794,111,16,13.79,1.74,True
+Hour_of_day,17,1228,1066,149,13,13.19,1.06,True
+Hour_of_day,18,956,808,132,16,15.48,1.67,True
+Hour_of_day,19,708,599,104,5,15.4,0.71,True
+Hour_of_day,2,84,70,13,1,16.67,1.19,True
+Hour_of_day,20,604,483,107,14,20.03,2.32,True
+Hour_of_day,21,401,339,45,17,15.46,4.24,True
+Hour_of_day,22,402,318,75,9,20.9,2.24,True
+Hour_of_day,23,209,156,50,3,25.36,1.44,True
+Hour_of_day,3,84,56,22,6,33.33,7.14,True
+Hour_of_day,4,91,81,9,1,10.99,1.1,True
+Hour_of_day,5,76,56,20,0,26.32,0.0,True
+Hour_of_day,6,214,178,32,4,16.82,1.87,True
+Hour_of_day,7,532,454,77,1,14.66,0.19,True
+Hour_of_day,8,828,718,108,2,13.29,0.24,True
+Hour_of_day,9,559,475,78,6,15.03,1.07,True

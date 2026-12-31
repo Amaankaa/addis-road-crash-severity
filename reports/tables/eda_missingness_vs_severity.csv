@@ -1,0 +1,24 @@
+column,overall_pct_missing,pct_missing_in_Slight Injury,pct_missing_in_Serious Injury,pct_missing_in_Fatal Injury,max_minus_min_pct_points
+Age_band_of_driver,12.57,13.15,9.87,3.8,9.35
+Casualty_severity,36.08,36.3,35.23,30.38,5.92
+Age_band_of_casualty,36.08,36.3,35.23,30.38,5.92
+Sex_of_casualty,36.08,36.3,35.23,30.38,5.92
+Casualty_class,36.08,36.3,35.23,30.38,5.92
+Types_of_Junction,8.75,8.55,9.64,12.03,3.48
+Weather_conditions,2.37,2.31,2.93,0.0,2.93
+Defect_of_vehicle,35.95,36.26,34.31,33.54,2.72
+Educational_level,6.83,6.8,6.83,8.86,2.06
+Driving_experience,7.0,6.9,7.4,8.86,1.96
+Fitness_of_casuality,21.39,21.46,21.17,19.62,1.84
+Vehicle_movement,3.22,3.09,3.84,4.43,1.34
+Type_of_vehicle,7.71,7.9,6.66,6.96,1.24
+Vehicle_driver_relation,4.81,4.79,4.88,5.7,0.91
+Owner_of_vehicle,3.91,3.9,4.07,3.16,0.91
+Area_accident_occured,2.28,2.25,2.41,3.16,0.91
+Sex_of_driver,1.45,1.53,1.03,0.63,0.9
+Road_surface_type,1.4,1.42,1.32,0.63,0.79
+Lanes_or_Medians,3.59,3.68,3.1,3.16,0.58
+Type_of_collision,1.37,1.3,1.84,1.27,0.57
+Work_of_casuality,26.12,26.09,26.28,26.58,0.49
+Service_year_of_vehicle,55.3,55.35,55.02,55.06,0.33
+Road_allignment,1.15,1.13,1.26,1.27,0.14
