@@ -1,0 +1,32 @@
+{
+  "rows_raw": 12316,
+  "rows_clean": 12316,
+  "rows_dropped": 0,
+  "columns": 32,
+  "target": "Accident_severity",
+  "target_distribution_clean": {
+    "Slight Injury": 10415,
+    "Serious Injury": 1743,
+    "Fatal Injury": 158
+  },
+  "missing_like_cells_raw": {
+    "blank": 20057,
+    "na_token": 17772,
+    "unknown": 5464,
+    "total": 43293
+  },
+  "missing_cells_after_cleaning": 43313,
+  "cells_set_to_missing_by_text_repair": 20,
+  "columns_with_missing_after_cleaning": 24,
+  "rows_with_any_missing_after_cleaning": 11388,
+  "pct_rows_with_any_missing_after_cleaning": 92.47,
+  "cells_changed_by_action": {
+    "drop exact duplicate rows": 0,
+    "label undocumented numeric codes": 356,
+    "placeholder -> missing": 43293,
+    "repair corrupted text": 5426,
+    "standardise target labels": 158,
+    "trim and collapse whitespace": 2376
+  },
+  "n_cleaning_log_entries": 37
+}

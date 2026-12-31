@@ -1,0 +1,33 @@
+column,role,n_unique_raw,n_blank,n_na_token,n_unknown,n_missing_like_raw,pct_missing_like_raw,n_whitespace_cells,n_case_variant_groups,n_numeric_code_cells,n_unique_clean,n_missing_after_cleaning,pct_missing_after_cleaning,top_value_after_cleaning,top_value_pct
+Time,time,1074,0,0,0,0,0.0,0,0,0,1074,0,0.0,15:30:00,0.97
+Day_of_week,categorical,7,0,0,0,0,0.0,0,0,0,7,0,0.0,Friday,16.57
+Age_band_of_driver,categorical,5,0,0,1548,1548,12.57,0,0,0,4,1548,12.57,18-30,34.68
+Sex_of_driver,categorical,3,0,0,178,178,1.45,0,0,0,2,178,1.45,Male,92.86
+Educational_level,categorical,8,741,0,100,841,6.83,0,0,0,6,841,6.83,Junior high school,61.86
+Vehicle_driver_relation,categorical,5,579,0,14,593,4.81,0,0,0,3,593,4.81,Employee,78.17
+Driving_experience,categorical,8,829,0,33,862,7.0,0,0,0,6,862,7.0,5-10yr,27.31
+Type_of_vehicle,categorical,18,950,0,0,950,7.71,0,0,0,17,950,7.71,Automobile,26.02
+Owner_of_vehicle,categorical,5,482,0,0,482,3.91,0,0,0,4,482,3.91,Owner,84.92
+Service_year_of_vehicle,categorical,7,3928,0,2883,6811,55.3,0,0,0,5,6811,55.3,2-5yrs,14.55
+Defect_of_vehicle,categorical,4,4427,0,0,4427,35.95,0,0,112,3,4427,35.95,No defect,63.15
+Area_accident_occured,categorical,15,239,0,22,261,2.12,2245,0,0,11,281,2.28,Other,31.01
+Lanes_or_Medians,categorical,8,385,0,57,442,3.59,0,0,0,6,442,3.59,Two-way (divided with broken lines road marking),35.82
+Road_allignment,categorical,10,142,0,0,142,1.15,0,0,0,9,142,1.15,Tangent road with flat terrain,84.92
+Types_of_Junction,categorical,9,887,0,191,1078,8.75,0,0,0,7,1078,8.75,Y Shape,36.89
+Road_surface_type,categorical,6,172,0,0,172,1.4,0,0,0,5,172,1.4,Asphalt roads,91.72
+Road_surface_conditions,categorical,4,0,0,0,0,0.0,0,0,0,4,0,0.0,Dry,75.84
+Light_conditions,categorical,4,0,0,0,0,0.0,0,0,0,4,0,0.0,Daylight,71.44
+Weather_conditions,categorical,9,0,0,292,292,2.37,0,0,0,8,292,2.37,Normal,81.71
+Type_of_collision,categorical,11,155,0,14,169,1.37,0,0,0,9,169,1.37,Vehicle with vehicle collision,71.24
+Number_of_vehicles_involved,numeric,6,0,0,0,0,0.0,0,0,0,6,0,0.0,2,67.72
+Number_of_casualties,numeric,8,0,0,0,0,0.0,0,0,0,8,0,0.0,1,68.18
+Vehicle_movement,categorical,14,308,0,88,396,3.22,0,0,0,12,396,3.22,Going straight,66.24
+Casualty_class,categorical,4,0,4443,0,4443,36.08,0,0,0,3,4443,36.08,Driver or rider,40.14
+Sex_of_casualty,categorical,3,0,4443,0,4443,36.08,0,0,0,2,4443,36.08,Male,42.65
+Age_band_of_casualty,categorical,6,0,4443,0,4443,36.08,0,0,244,5,4443,36.08,18-30,25.54
+Casualty_severity,categorical,4,0,4443,0,4443,36.08,0,0,7873,3,4443,36.08,3,57.45
+Work_of_casuality,categorical,8,3198,0,19,3217,26.12,0,0,0,6,3217,26.12,Driver,47.93
+Fitness_of_casuality,categorical,6,2635,0,0,2635,21.39,0,0,0,4,2635,21.39,Normal,78.17
+Pedestrian_movement,categorical,9,0,0,0,0,0.0,131,0,0,9,0,0.0,Not a Pedestrian,92.48
+Cause_of_accident,categorical,20,0,0,25,25,0.2,0,0,0,19,25,0.2,No distancing,18.37
+Accident_severity,target,3,0,0,0,0,0.0,0,0,0,3,0,0.0,Slight Injury,84.56

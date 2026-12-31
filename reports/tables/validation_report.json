@@ -1,0 +1,196 @@
+{
+  "raw_validation": {
+    "rows": 12316,
+    "columns": 32,
+    "passed": true,
+    "n_errors": 0,
+    "n_warnings": 6,
+    "checks": [
+      {
+        "name": "checksum",
+        "status": "pass",
+        "severity": "error",
+        "detail": "SHA-256 975716a9e7014e5f49eaca3cf7ba282f3fa7a36db3a30fca79d7cb42e06df053 (expected 975716a9e7014e5f49eaca3cf7ba282f3fa7a36db3a30fca79d7cb42e06df053); file size 4302433 bytes"
+      },
+      {
+        "name": "row_count",
+        "status": "pass",
+        "severity": "error",
+        "detail": "12316 rows (expected 12316)"
+      },
+      {
+        "name": "columns",
+        "status": "pass",
+        "severity": "error",
+        "detail": "32 columns; names and order match the schema"
+      },
+      {
+        "name": "no_entirely_empty_columns",
+        "status": "pass",
+        "severity": "error",
+        "detail": "0 entirely empty columns"
+      },
+      {
+        "name": "time_format_HH:MM:SS",
+        "status": "pass",
+        "severity": "error",
+        "detail": "0 unparseable Time values; hours range 0-23"
+      },
+      {
+        "name": "numeric_Number_of_vehicles_involved",
+        "status": "pass",
+        "severity": "error",
+        "detail": "0 non-integer cells; 0 values outside 1-20; observed min 1, max 7"
+      },
+      {
+        "name": "numeric_Number_of_casualties",
+        "status": "pass",
+        "severity": "error",
+        "detail": "0 non-integer cells; 0 values outside 1-30; observed min 1, max 8"
+      },
+      {
+        "name": "target_labels",
+        "status": "pass",
+        "severity": "error",
+        "detail": "target labels: {'Slight Injury': 10415, 'Serious Injury': 1743, 'Fatal injury': 158}; unexpected labels: []"
+      },
+      {
+        "name": "expected_values_Day_of_week",
+        "status": "pass",
+        "severity": "warning",
+        "detail": "0 cells outside the known value set (placeholders excluded)"
+      },
+      {
+        "name": "expected_values_Sex_of_driver",
+        "status": "pass",
+        "severity": "warning",
+        "detail": "0 cells outside the known value set (placeholders excluded)"
+      },
+      {
+        "name": "expected_values_Light_conditions",
+        "status": "pass",
+        "severity": "warning",
+        "detail": "0 cells outside the known value set (placeholders excluded)"
+      },
+      {
+        "name": "expected_values_Road_surface_conditions",
+        "status": "pass",
+        "severity": "warning",
+        "detail": "0 cells outside the known value set (placeholders excluded)"
+      },
+      {
+        "name": "exact_duplicate_rows",
+        "status": "pass",
+        "severity": "warning",
+        "detail": "0 exact duplicate rows"
+      },
+      {
+        "name": "whitespace",
+        "status": "WARN",
+        "severity": "warning",
+        "detail": "2376 cells with leading, trailing or repeated spaces in 2 columns",
+        "data": {
+          "Area_accident_occured": 2245,
+          "Pedestrian_movement": 131
+        }
+      },
+      {
+        "name": "whitespace_variants",
+        "status": "WARN",
+        "severity": "warning",
+        "detail": "1 categories become identical to another category once spaces are tidied (Area_accident_occured)",
+        "data": {
+          "Area_accident_occured": 1
+        }
+      },
+      {
+        "name": "case_variants",
+        "status": "pass",
+        "severity": "warning",
+        "detail": "0 columns have spellings that differ only by letter case"
+      },
+      {
+        "name": "numeric_codes_in_text_columns",
+        "status": "WARN",
+        "severity": "warning",
+        "detail": "356 cells hold bare numeric codes inside text columns (Defect_of_vehicle, Age_band_of_casualty)",
+        "data": {
+          "Defect_of_vehicle": {
+            "7": 76,
+            "5": 36
+          },
+          "Age_band_of_casualty": {
+            "5": 244
+          }
+        }
+      },
+      {
+        "name": "embedded_corruption",
+        "status": "WARN",
+        "severity": "warning",
+        "detail": "468 cells contain 'Not a Pedestrian' glued inside another word",
+        "data": {
+          "Pedestrian_movement": {
+            "Crossing from nearside - masked by parked or statioNot a Pedestrianry vehicle": 337,
+            "Crossing from offside - masked by parked or statioNot a Pedestrianry vehicle": 72,
+            "In carriageway, statioNot a Pedestrianry - not crossing (standing or playing)": 46,
+            "In carriageway, statioNot a Pedestrianry - not crossing (standing or playing) - masked by parked or statioNot a Pedestrianry vehicle": 13
+          }
+        }
+      },
+      {
+        "name": "concatenated_values",
+        "status": "WARN",
+        "severity": "warning",
+        "detail": "39 cells are two category names written back to back",
+        "data": {
+          "Area_accident_occured": {
+            "Rural village areasOffice areas": {
+              "parts": [
+                "Rural village areas",
+                "Office areas"
+              ],
+              "count": 20
+            }
+          },
+          "Fitness_of_casuality": {
+            "NormalNormal": {
+              "parts": [
+                "Normal",
+                "Normal"
+              ],
+              "count": 19
+            }
+          }
+        }
+      },
+      {
+        "name": "question_mark_ranges",
+        "status": "WARN",
+        "severity": "warning",
+        "detail": "3259 cells contain a '?' between two digits (lost range dash)",
+        "data": {
+          "Type_of_vehicle": 3259
+        }
+      }
+    ],
+    "observations": {
+      "na_columns": [
+        "Casualty_class",
+        "Sex_of_casualty",
+        "Age_band_of_casualty",
+        "Casualty_severity"
+      ],
+      "na_rows_identical_across_columns": true,
+      "na_rows": 4443
+    }
+  },
+  "clean_validation": {
+    "passed": true,
+    "problems": [],
+    "remaining_known_problems": {},
+    "rows": 12316,
+    "columns": 32,
+    "round_trip_csv_ok": true
+  }
+}
