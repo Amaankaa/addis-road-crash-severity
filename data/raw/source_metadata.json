@@ -1,0 +1,28 @@
+{
+  "dataset_title": "Road Traffic Accident Dataset of Addis Ababa City",
+  "author": "Tarikwa Tesfa Bedane",
+  "publisher": "Mendeley Data (version 2, published 2024-03-12)",
+  "doi": "10.17632/xytv86278f.2",
+  "landing_page": "https://data.mendeley.com/datasets/xytv86278f/2",
+  "license": "CC BY 4.0",
+  "official_url": "https://data.mendeley.com/public-files/datasets/xytv86278f/files/059292dd-1d37-4b87-9c3e-1e0c5ab7a388/file_downloaded",
+  "mirror_url": "https://raw.githubusercontent.com/avikumart/Road-Traffic-Severity-Classification-Project/main/RTA%20Dataset.csv",
+  "url_used": "official",
+  "url_used_address": "https://data.mendeley.com/public-files/datasets/xytv86278f/files/059292dd-1d37-4b87-9c3e-1e0c5ab7a388/file_downloaded",
+  "download_attempts": [
+    {
+      "source": "official",
+      "url": "https://data.mendeley.com/public-files/datasets/xytv86278f/files/059292dd-1d37-4b87-9c3e-1e0c5ab7a388/file_downloaded",
+      "http_status": 200,
+      "bytes_received": 4302433,
+      "outcome": "ok - checksum matches"
+    }
+  ],
+  "access_date": "2026-12-31",
+  "recorded_at_utc": "2026-12-31T19:17:59+00:00",
+  "sha256_expected": "975716a9e7014e5f49eaca3cf7ba282f3fa7a36db3a30fca79d7cb42e06df053",
+  "sha256_actual": "975716a9e7014e5f49eaca3cf7ba282f3fa7a36db3a30fca79d7cb42e06df053",
+  "sha256_verified": true,
+  "size_bytes": 4302433,
+  "local_path": "data/raw/RTA_Dataset.csv"
+}
